@@ -1,4 +1,0 @@
-📢 **Anthropic ニュース**
-**耐量子暗号への移行に関する共同声明**
-Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社が、耐量子暗号（PQC）への移行を促進する共同声明を発表した。米政府機関CISAが公表したNIST PQC標準アルゴリズムの採用ガイダンスを強く支持し、組織・政府に対して移行を「できる限り早く」加速するよう呼びかけている。将来の量子コンピュータによる攻撃からデータと通信を保護することを目的に、各社はインターネット全体での移行を支援していく。
-🔗 https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
