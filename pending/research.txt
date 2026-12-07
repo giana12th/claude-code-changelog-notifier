@@ -1,0 +1,10 @@
+🔬 **Anthropic Research**
+**フロンティアのペース調整のためのモデル能力測定** `Alignment / AI Safety`
+
+AnthropicのJared Kaplan氏が、OpenAIによる事前学習損失（perplexity）を基準にAI開発ペースを調整する提案に応答し、自社の損失曲線と総合能力指標（Epoch Capabilities Index）を公開・比較した研究。
+
+損失は強化学習（Reinforcement Learning、RL）による能力向上をほとんど反映せず、GPT-4.5はo3より損失が低いにもかかわらず、能力スコアはo3の方が高いことがわかった。損失に上限を設けると各ラボはRL強化に注力するようになり、かえって危険な能力開発を促進しかねない。また損失は意図的に操作できる可能性も指摘している。
+
+著者は単一指標への依存を避け、①総合能力スコア、②監視・制御の回避能力、③AIが研究を加速する度合いの3指標を組み合わせ、独立した評価者が検証する体制を提案。事前学習損失だけで開発を管理しようとすると、見かけの安全性を高めながら実際のリスクを高める抜け穴になりうると警鐘を鳴らしている。
+
+🔗 https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
