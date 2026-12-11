@@ -1,0 +1,4 @@
+📢 **Anthropic ニュース**
+**8月リスクレポートのアライメントおよびAI R&Dリスク評価を更新**
+Anthropicが最新モデル「Model 7」の評価を踏まえ、2026年8月のRisk Reportを更新した。アライメントリスクは従来の「very low」から「low」に引き上げられ、AI R&DリスクはModel 7が自律的にプロダクション採用可能な改善を生み出せるようになったことを受け「low」から「uncertain」に変更された。対策として次世代フロンティアモデルの事前学習を1月まで延期し、モデルの重みセキュリティ強化やRL学習環境の整備を進めている。
+🔗 https://www.anthropic.com/news/risk-report-updates
