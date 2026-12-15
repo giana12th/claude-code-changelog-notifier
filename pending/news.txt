@@ -1,8 +1,0 @@
-📢 **Anthropic ニュース**
-**Claudeをロシアの欺瞞的徴兵工作に悪用した活動の阻止**
-Anthropic、OpenAI、Meta の3社が協力して、モスクワのソフトウェア企業 Skala Technologies が主導するロシア連動の欺瞞的徴兵工作を阻止した。この工作は、ジンバブエやコンゴ民主共和国などの低所得国の経済的に脆弱な人々に虚偽の求人広告でロシア軍への入隊を勧誘するもので、Claude がバックオフィスツールとして採用CRMやスクリプト構築に悪用されていた。Anthropic は関係アカウントを停止し、少なくとも15名がロシアに到着したと記録されている。
-🔗 https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-
-**AI企業への独立評価者組み込みに関するポリシー原則**
-Anthropic は、フロンティアAI開発者内に独立検証組織（IVO）の組み込みを義務付ける法律に向けた7つのポリシー原則を公表した。IVO は制御喪失・生物兵器・モデル重みのセキュリティなどの壊滅的リスクを評価し、社内安全スタッフと同等のアクセス権を持ち、証拠に基づく報告書を公開することが求められる。Anthropic はすでに METR のチームを受け入れており、2027年にこうした法律の成立を政策立案者に促している。
-🔗 https://www.anthropic.com/news/policy-principles-embedded-evaluators
