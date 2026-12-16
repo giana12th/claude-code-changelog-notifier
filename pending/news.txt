@@ -1,0 +1,4 @@
+📢 **Anthropic ニュース**
+**ArmとともにModel Hardware Standardを前進させる**
+AnthropicとHHMI Janelia Research Campus、ArmがAIエージェントによる物理デバイスの安全な操作を可能にするModel Hardware Standard（MHS）を、センサーからロボットまで対応できるよう1年かけて拡張したと発表した。ArmのサポートによりMHSはネットワーク化されたデバイスフリートや低電力ハードウェアにも対応可能となり、Infineon・NXP Semiconductors・Universal Robots・AWS・Oracleなどが自社製品への統合を進めている。現在はリサーチプレビュー段階で、今後オープンソースとして公開する予定。
+🔗 https://www.anthropic.com/news/model-hardware-standard-arm
