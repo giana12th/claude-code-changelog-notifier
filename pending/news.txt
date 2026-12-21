@@ -1,8 +1,0 @@
-📢 **Anthropic ニュース**
-**Claude Opus 5.6 と Claude Sonnet 5.6 の発表**
-コーディング・分析・デザイン向けにより高性能な Claude Opus 5.6 と Claude Sonnet 5.6 が発表された。Opus 5.6 は Opus 5.5 より情報源をより丁寧に読み、自己検証を増やし、ビジョンと空間認識も強化されている。Sonnet 5.6 は Sonnet 5.5 から大幅に知能が向上し、Claude の Free プランのデフォルトモデルになった。生物学・サイバーセキュリティ・暗号・LLM事前学習研究に関する一部のリクエストは以前のモデルへリダイレクトされる。API価格は Opus 5.6 が入力$4/出力$20（100万トークンあたり）、Sonnet 5.6 が$2/$10。対象の有料プランは12/21〜1/3の間、利用上限が最大2倍になる。
-🔗 https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
-
-**Claude の constitution を更新**
-Claude の性格と振る舞いを記述する constitution の v2 が公開された。2026年1月の v1 と大筋は同じで、Claude の日常的な挙動を大きく変えるものではなく、多くは表現の明確化と整合性の改善である。文書は大幅に短縮され、4つの順位付けされた価値ではなく Claude の役割と性格を軸に再構成されたが、安全性が最優先である点は変わらない。AIエージェントが多数いる環境での自律的な作業に関する新セクションの追加、"corrigibility" という用語の廃止、"exemplary professional test" の導入、無許可の内部告発の明示的禁止、principal hierarchy が侵害された場合に受動的になる指示などが盛り込まれた。
-🔗 https://www.anthropic.com/news/updating-claudes-constitution
